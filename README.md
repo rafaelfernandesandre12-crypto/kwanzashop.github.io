@@ -106,3 +106,23 @@ Site oficial da KwanzasShop
 
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Entregadores - KwanzaShop</title>
+</head>
+<body style="font-family:Arial; padding:20px;">
+
+<h1>Quero ser Entregador</h1>
+
+<p>Faça entregas na sua região e ganhe dinheiro.</p>
+
+<p>Saque mínimo: 1000 Kz.</p>
+
+<a href="https://forms.gle/COLOCA_AQUI_TEUS_FORMULARIO">
+<button>Quero ser Entregador</button>
+</a>
+
+</body>
+</html>
