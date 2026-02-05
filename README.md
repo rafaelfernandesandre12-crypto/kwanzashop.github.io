@@ -126,3 +126,25 @@ Site oficial da KwanzasShop
 
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Ver Saldo - KwanzaShop</title>
+</head>
+<body style="font-family:Arial; padding:20px;">
+
+<h1>Consultar Saldo</h1>
+
+<p>Digite o seu código de afiliado ou entregador:</p>
+
+<input type="text" placeholder="Ex: AF001">
+
+<p>Para consultar o saldo, entre em contacto pelo WhatsApp.</p>
+
+<a href="https://wa.me/244900000000">
+<button>Falar no WhatsApp</button>
+</a>
+
+</body>
+</html>
