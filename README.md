@@ -80,3 +80,9 @@ Site oficial da KwanzasShop
 
 </body>
 </html>
+<nav style="background:#fff; padding:10px; text-align:center;">
+  <a href="#produtos" style="margin:10px;">Produtos</a>
+  <a href="afiliados.html" style="margin:10px;">Afiliados</a>
+  <a href="entregadores.html" style="margin:10px;">Entregadores</a>
+  <a href="saldo.html" style="margin:10px;">Ver Saldo</a>
+</nav>
