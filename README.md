@@ -86,3 +86,23 @@ Site oficial da KwanzasShop
   <a href="entregadores.html" style="margin:10px;">Entregadores</a>
   <a href="saldo.html" style="margin:10px;">Ver Saldo</a>
 </nav>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Afiliados - KwanzaShop</title>
+</head>
+<body style="font-family:Arial; padding:20px;">
+
+<h1>Programa de Afiliados - KwanzaShop</h1>
+
+<p>Ganhe dinheiro vendendo produtos da KwanzaShop.</p>
+
+<p>Comissão por venda. Saque mínimo: 1000 Kz.</p>
+
+<a href="https://forms.gle/COLOCA_AQUI_TEUS_FORMULARIO">
+<button>Quero ser Afiliado</button>
+</a>
+
+</body>
+</html>
